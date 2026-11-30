@@ -3,7 +3,7 @@
 **Full Stack and AI Engineer** based in Addis Ababa, Ethiopia. I build full stack web applications, and lately I spend most of my time on AI engineering: RAG systems and prompt engineering for a personalized learning platform.
 
 - 🎓 BSc in Software Engineering, Addis Ababa University
-- 🤖 Currently building a full RAG (Retrieval-Augmented Generation) system that turns students' uploaded materials into context-aware explanations
+- 🤖 Currently building Linkup Socials, a social media app where users can create their own channels to post a regulated articles and podcast for their followers.
 - 🧩 400+ problems solved on LeetCode and Codeforces through **A2SV** (Africa to Silicon Valley, backed by Google)
 - 🎤 I organize and host developer events, including the first **Cursor Hackathon in Africa**
 - 👩‍💻 Co-founder of **Thrive Club**, a women-for-women tech community at Addis Ababa University
